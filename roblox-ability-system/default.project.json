@@ -1,0 +1,27 @@
+{
+  "name": "AbilitySystemDemo",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "AbilitySystem": {
+        "$path": "src/ReplicatedStorage/AbilitySystem"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "AbilitySystem": {
+        "$path": "src/ServerScriptService/AbilitySystem"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "AbilityController": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/AbilityController.client.lua"
+        }
+      }
+    }
+  }
+}
